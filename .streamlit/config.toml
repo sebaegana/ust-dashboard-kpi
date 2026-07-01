@@ -1,0 +1,62 @@
+# =============================================================================
+# CONFIGURACIÓN DE STREAMLIT — config.toml
+# =============================================================================
+# Este archivo controla el comportamiento y la apariencia visual de la app.
+# Streamlit lo lee automáticamente al iniciar si está en la carpeta .streamlit/
+# que debe estar al mismo nivel que app.py.
+#
+# Referencia completa de opciones:
+#   https://docs.streamlit.io/develop/api-reference/configuration/config.toml
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# [theme] — Paleta de colores y tipografía de la interfaz
+# -----------------------------------------------------------------------------
+# Streamlit permite definir un tema visual personalizado que se aplica a todos
+# los componentes de la app: botones, sliders, textos, fondos, etc.
+#
+# Los colores deben estar en formato hexadecimal (#RRGGBB).
+# Para encontrar el código hex de un color institucional, puedes usar:
+#   - El manual de marca de la institución
+#   - La herramienta de cuentagotas de PowerPoint sobre el logo
+#   - Sitios como https://colorpicker.me
+
+[theme]
+
+# Color primario: se aplica a elementos interactivos (botones activos,
+# sliders, checkboxes, selectbox al hacer foco).
+# Aquí usamos el verde oscuro oficial de la UST.
+primaryColor = "#1D5C35"
+
+# Color de fondo principal de la app (área de contenido central).
+# Blanco puro para máxima legibilidad sobre las métricas y gráficos.
+backgroundColor = "#FFFFFF"
+
+# Color de fondo secundario: se aplica al sidebar y a contenedores
+# como st.expander() y st.container() con borde.
+# Usamos el verde suave UST para distinguir el sidebar del contenido.
+secondaryBackgroundColor = "#E8F0EB"
+
+# Color del texto general de la app.
+# Negro casi puro para contraste óptimo sobre fondos claros.
+textColor = "#1a1a1a"
+
+# Familia tipográfica. Opciones válidas:
+#   "sans serif"  — fuente sin serifa (más moderna, recomendada para dashboards)
+#   "serif"       — fuente con serifa (más formal, similar a documentos)
+#   "monospace"   — fuente de ancho fijo (útil si la app muestra mucho código)
+font = "sans serif"
+
+
+# -----------------------------------------------------------------------------
+# [browser] — Comportamiento del navegador y privacidad
+# -----------------------------------------------------------------------------
+
+[browser]
+
+# Streamlit recopila métricas de uso anónimas por defecto para mejorar
+# el producto. Esto no incluye datos del usuario ni del contenido de la app.
+# Lo desactivamos para entornos académicos o corporativos donde se prefiere
+# no enviar telemetría a servidores externos.
+gatherUsageStats = false

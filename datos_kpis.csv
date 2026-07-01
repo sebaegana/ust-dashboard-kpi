@@ -1,0 +1,49 @@
+mes,periodo,perspectiva,indicador,valor,meta,mayor_es_mejor,unidad
+1,Ene 2024,Financiera,Margen operacional,18.5,20.0,True,%
+2,Feb 2024,Financiera,Margen operacional,19.2,20.0,True,%
+3,Mar 2024,Financiera,Margen operacional,21.3,20.0,True,%
+4,Abr 2024,Financiera,Margen operacional,20.8,20.0,True,%
+5,May 2024,Financiera,Margen operacional,22.1,20.0,True,%
+6,Jun 2024,Financiera,Margen operacional,21.7,20.0,True,%
+1,Ene 2024,Financiera,Crecimiento ingresos,3.2,5.0,True,%
+2,Feb 2024,Financiera,Crecimiento ingresos,4.1,5.0,True,%
+3,Mar 2024,Financiera,Crecimiento ingresos,5.5,5.0,True,%
+4,Abr 2024,Financiera,Crecimiento ingresos,6.0,5.0,True,%
+5,May 2024,Financiera,Crecimiento ingresos,5.8,5.0,True,%
+6,Jun 2024,Financiera,Crecimiento ingresos,7.2,5.0,True,%
+1,Ene 2024,Clientes,NPS,42,50,True,puntos
+2,Feb 2024,Clientes,NPS,45,50,True,puntos
+3,Mar 2024,Clientes,NPS,48,50,True,puntos
+4,Abr 2024,Clientes,NPS,51,50,True,puntos
+5,May 2024,Clientes,NPS,53,50,True,puntos
+6,Jun 2024,Clientes,NPS,55,50,True,puntos
+1,Ene 2024,Clientes,Tasa de retención,82.0,85.0,True,%
+2,Feb 2024,Clientes,Tasa de retención,83.5,85.0,True,%
+3,Mar 2024,Clientes,Tasa de retención,84.0,85.0,True,%
+4,Abr 2024,Clientes,Tasa de retención,86.2,85.0,True,%
+5,May 2024,Clientes,Tasa de retención,85.5,85.0,True,%
+6,Jun 2024,Clientes,Tasa de retención,87.1,85.0,True,%
+1,Ene 2024,Procesos,Tiempo de ciclo (días),12.0,10.0,False,días
+2,Feb 2024,Procesos,Tiempo de ciclo (días),11.5,10.0,False,días
+3,Mar 2024,Procesos,Tiempo de ciclo (días),10.8,10.0,False,días
+4,Abr 2024,Procesos,Tiempo de ciclo (días),10.2,10.0,False,días
+5,May 2024,Procesos,Tiempo de ciclo (días),9.8,10.0,False,días
+6,Jun 2024,Procesos,Tiempo de ciclo (días),9.5,10.0,False,días
+1,Ene 2024,Procesos,Tasa de error,4.2,3.0,False,%
+2,Feb 2024,Procesos,Tasa de error,3.8,3.0,False,%
+3,Mar 2024,Procesos,Tasa de error,3.5,3.0,False,%
+4,Abr 2024,Procesos,Tasa de error,3.1,3.0,False,%
+5,May 2024,Procesos,Tasa de error,2.9,3.0,False,%
+6,Jun 2024,Procesos,Tasa de error,2.7,3.0,False,%
+1,Ene 2024,Aprendizaje,Horas de capacitación,18,24,True,hrs
+2,Feb 2024,Aprendizaje,Horas de capacitación,20,24,True,hrs
+3,Mar 2024,Aprendizaje,Horas de capacitación,22,24,True,hrs
+4,Abr 2024,Aprendizaje,Horas de capacitación,24,24,True,hrs
+5,May 2024,Aprendizaje,Horas de capacitación,26,24,True,hrs
+6,Jun 2024,Aprendizaje,Horas de capacitación,25,24,True,hrs
+1,Ene 2024,Aprendizaje,Rotación de personal,8.5,6.0,False,%
+2,Feb 2024,Aprendizaje,Rotación de personal,7.8,6.0,False,%
+3,Mar 2024,Aprendizaje,Rotación de personal,7.2,6.0,False,%
+4,Abr 2024,Aprendizaje,Rotación de personal,6.5,6.0,False,%
+5,May 2024,Aprendizaje,Rotación de personal,6.1,6.0,False,%
+6,Jun 2024,Aprendizaje,Rotación de personal,5.8,6.0,False,%
