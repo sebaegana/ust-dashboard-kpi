@@ -221,19 +221,26 @@ st.divider()
 
 st.subheader("Resumen de indicadores")
 
-cols = st.columns(len(df_periodo))
+# Máximo 4 tarjetas por fila para que los textos no se corten
+COLS_POR_FILA = 4
+filas_metricas = [
+    df_periodo.iloc[i : i + COLS_POR_FILA]
+    for i in range(0, len(df_periodo), COLS_POR_FILA)
+]
 
-for col, (_, row) in zip(cols, df_periodo.iterrows()):
-    icono, _ = semaforo(row["valor"], row["meta"], row["mayor_es_mejor"])
-    delta     = row["valor"] - row["meta"]
-    delta_str = f"{delta:+.1f} {row['unidad']} vs meta"
+for fila_df in filas_metricas:
+    cols = st.columns(COLS_POR_FILA)
+    for col, (_, row) in zip(cols, fila_df.iterrows()):
+        icono, _ = semaforo(row["valor"], row["meta"], row["mayor_es_mejor"])
+        delta     = row["valor"] - row["meta"]
+        delta_str = f"{delta:+.1f} {row['unidad']} vs meta"
 
-    col.metric(
-        label=f"{icono} {row['indicador']}",
-        value=f"{row['valor']} {row['unidad']}",
-        delta=delta_str,
-        delta_color="normal" if row["mayor_es_mejor"] else "inverse",
-    )
+        col.metric(
+            label=f"{icono} {row['indicador']}",
+            value=f"{row['valor']} {row['unidad']}",
+            delta=delta_str,
+            delta_color="normal" if row["mayor_es_mejor"] else "inverse",
+        )
 
 st.divider()
 
